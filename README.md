@@ -1,7 +1,7 @@
 # Jogo da Senha (Mastermind)
 
 Jogo em Java, executado no terminal, em que o jogador precisa descobrir uma senha
-secreta de 4 números (de 1 a 6) com base em dicas a cada tentativa.
+secreta de 4 números (de 1 a 6) com base em dicas até 10 tentativas.
 
 ## Como funciona
 
@@ -10,15 +10,15 @@ secreta de 4 números (de 1 a 6) com base em dicas a cada tentativa.
 3. O programa informa:
    - quantos números estão **na posição correta**;
    - quantos números existem na senha, mas estão em **posição errada**.
-4. O jogo termina quando o jogador acerta os 4 números ou as 10 tentativas acabam levando a vitória do computador.
+4. O jogo termina quando o jogador acerta os 4 números ou as 10 tentativas acabam, levando a vitória do computador.
 
 ### Exemplo
 
 ```
 Digite 4 números de 1 a 6 separados por espaco: 1 2 3 4
-Posição correta: 1 | Posição errada: 2
+Digitos corretos: 1 | Digitos deslocados: 2
 Digite 4 números de 1 a 6 separados por espaco: 1 3 2 5
-Posição correta: 2 | Posição errada: 1
+Digitos corretos: 2 | Digitos deslocados: 1
 ...
 Você acertou em 5 tentativas!
 ```
