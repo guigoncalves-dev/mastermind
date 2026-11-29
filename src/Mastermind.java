@@ -69,12 +69,13 @@ public class Mastermind {
         boolean win = false;
 
         for (int i = 1; i <= 10 && !win; i++){
-            System.out.println("Tentativa" + i + "de 10");
+            System.out.println("Tentativa " + i + " de 10");
             int[] attempt = readAttempt(sc);
             int[] result = checkPassword(password, attempt);
 
             System.out.println("Digitos corretos: " + result[0]);
             System.out.println("Digitos deslocados: " + result[1]);
+            System.out.println();
 
             if (result[0] == 4){
                 win = true;
@@ -85,9 +86,9 @@ public class Mastermind {
             System.out.println("Parabéns, você descobriu a senha correta!");
         } else {
             System.out.println("As tentativas acabaram. O computador venceu!");
-            System.out.println("A senha era: ");
+            System.out.print("A senha era: ");
             for (int n : password){
-                System.out.println(n + " ");
+                System.out.print(n + " ");
             }
             System.out.println();
         }
