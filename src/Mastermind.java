@@ -62,4 +62,35 @@ public class Mastermind {
         }
         return attempt;
     }
+
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int[] password = generatePassword();
+        boolean win = false;
+
+        for (int i = 1; i <= 10 && !win; i++){
+            System.out.println("Tentativa" + i + "de 10");
+            int[] attempt = readAttempt(sc);
+            int[] result = checkPassword(password, attempt);
+
+            System.out.println("Digitos corretos: " + result[0]);
+            System.out.println("Digitos deslocados: " + result[1]);
+
+            if (result[0] == 4){
+                win = true;
+            }
+        }
+
+        if (win){
+            System.out.println("Parabéns, você descobriu a senha correta!");
+        } else {
+            System.out.println("As tentativas acabaram. O computador venceu!");
+            System.out.println("A senha era: ");
+            for (int n : password){
+                System.out.println(n + " ");
+            }
+            System.out.println();
+        }
+        sc.close();
+    }
 }
