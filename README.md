@@ -16,11 +16,14 @@ secreta de 4 números (de 1 a 6) com base em dicas até 10 tentativas.
 
 ```
 Digite 4 números de 1 a 6 separados por espaco: 1 2 3 4
-Digitos corretos: 1 | Digitos deslocados: 2
+Digitos corretos: 1 
+Digitos deslocados: 2
+
 Digite 4 números de 1 a 6 separados por espaco: 1 3 2 5
-Digitos corretos: 2 | Digitos deslocados: 1
+Digitos corretos: 2 
+Digitos deslocados: 1
 ...
-Você acertou em 5 tentativas!
+Parabéns, você descobriu a senha correta!
 ```
 
 ## Estrutura do código
